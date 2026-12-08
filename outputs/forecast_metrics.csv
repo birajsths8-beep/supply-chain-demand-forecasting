@@ -1,0 +1,5 @@
+model,rmse,mae,mape_pct
+seasonal naive (same month last year),18985.7,15467.89,24.52
+linear trend,23664.5,19663.55,44.41
+3-month moving average,31208.55,26605.82,66.0
+naive (last month),44191.89,39472.57,97.32
